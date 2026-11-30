@@ -11,6 +11,10 @@ int main(void)
         return 1;
     }
 
+    else
+    {
+        fprintf(file, "My first C file operation");
+    }
     fclose(file); // ファイルを閉じる
     return 0;
 }
