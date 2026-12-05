@@ -14,13 +14,14 @@ int main(void)
 
     else
     {
-        while (2)
+        while (1)
         {
             char buffer[100];
+            // ファイルから読み込む
             fgets(buffer, sizeof(buffer), file); // elseの中にchar, fgets を入れた
+            // 読み込んだ内容を表示する
             printf("%s", buffer);
-            printf("\n");
-            return printf("%s", buffer);
+            break;
         }
     }
     fclose(file); // ファイルを閉じる
