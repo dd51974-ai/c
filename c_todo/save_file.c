@@ -19,7 +19,8 @@ int main(void)
             char buffer[100];
             fgets(buffer, sizeof(buffer), file); // elseの中にchar, fgets を入れた
             printf("%s", buffer);
-            break;;
+            printf("\n");
+            return printf("%s", buffer);
         }
     }
     fclose(file); // ファイルを閉じる
