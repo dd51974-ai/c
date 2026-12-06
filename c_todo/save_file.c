@@ -5,7 +5,6 @@ int main(void)
     
     FILE *file; // ファイルを扱うためのポインタ
     file = fopen("tasks.txt", "r"); // ファイルを開く
-
     if (file == NULL)
     {
         printf("File could not be opened\n");
@@ -14,11 +13,9 @@ int main(void)
 
     else
     {
-        while (fgets(buffer, sizeof(buffer), file) != NULL) // fgets(保存先の配列, 配列のサイズ, ファイルポインタ)
+        char buffer[100]; // 文字列を保存する配列を用意した
+        while (fgets(buffer, sizeof(buffer), file) != NULL) // fgets(保存先の配列(ポインタ), 配列のサイズ, ファイルポインタ), fgets()でファイルから1行読み込む
         {
-            char buffer[100];
-            // ファイルから読み込む
-            fgets(buffer, sizeof(buffer), file); // elseの中にchar, fgets を入れた
             // 読み込んだ内容を表示する
             printf("%s", buffer);
         }
