@@ -1,4 +1,0 @@
-My first C file operation
-Learn C language
-Build a ToDo app
-Study Python

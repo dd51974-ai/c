@@ -4,7 +4,7 @@ int main(void)
 {
     
     FILE *file; // ファイルを扱うためのポインタ
-    file = fopen("tasks.txt", "r"); // ファイルを開く
+    file = fopen("tasks.txt", "w"); // ファイルを開く
     if (file == NULL)
     {
         printf("File could not be opened\n");
@@ -18,6 +18,8 @@ int main(void)
         {
             // 読み込んだ内容を表示する
             printf("%s", buffer);
+            printf("\n");
+            fprintf(file, "Learn C language\n");
         }
     }
     fclose(file); // ファイルを閉じる
