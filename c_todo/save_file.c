@@ -14,7 +14,7 @@ int main(void)
 
     else
     {
-        while (fgets())
+        while (fgets(buffer, sizeof(buffer), file) != NULL) // fgets(保存先の配列, 配列のサイズ, ファイルポインタ)
         {
             char buffer[100];
             // ファイルから読み込む
