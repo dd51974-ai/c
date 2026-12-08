@@ -14,13 +14,12 @@ int main(void)
     else
     {
         char buffer[100]; // 文字列を保存する配列を用意した
-        while (fgets(buffer, sizeof(buffer), file) != NULL) // fgets(保存先の配列(ポインタ), 配列のサイズ, ファイルポインタ), fgets()でファイルから1行読み込む
-        {
-            // 読み込んだ内容を表示する
-            printf("%s", buffer);
-            printf("\n");
-            fprintf(file, "Learn C language\n");
-        }
+        // 読み込んだ内容を表示する
+        printf("%s", buffer);
+        printf("\n");
+        fprintf(file, "Learn C language\n");
+        fprintf(file, "Build a Todo app\n");
+        fprintf(file, "Study Python\n");
     }
     fclose(file); // ファイルを閉じる
     return 0;
