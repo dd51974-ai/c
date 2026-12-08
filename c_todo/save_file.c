@@ -13,13 +13,10 @@ int main(void)
 
     else
     {
-        char buffer[100]; // 文字列を保存する配列を用意した
-        // 読み込んだ内容を表示する
-        printf("%s", buffer);
-        printf("\n");
         fprintf(file, "Learn C language\n");
         fprintf(file, "Build a Todo app\n");
         fprintf(file, "Study Python\n");
+        fprintf(file, "Go to TOYOTA\n");
     }
     fclose(file); // ファイルを閉じる
     return 0;
