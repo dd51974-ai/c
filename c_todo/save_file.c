@@ -2,6 +2,7 @@
 
 int main(void)
 {
+    char buffer[100];
     
     FILE *file; // ファイルを扱うためのポインタ
     file = fopen("tasks.txt", "w"); // ファイルを開く
@@ -13,10 +14,8 @@ int main(void)
 
     else
     {
-        fprintf(file, "Learn C language\n");
-        fprintf(file, "Build a Todo app\n");
-        fprintf(file, "Study Python\n");
-        fprintf(file, "Go to TOYOTA\n");
+        fgets(buffer, sizeof(buffer), stdin);
+        fprintf(file, "%s", buffer);
     }
     fclose(file); // ファイルを閉じる
     return 0;

@@ -1,4 +1,1 @@
-Learn C language
-Build a Todo app
-Study Python
-Go to TOYOTA
+GO to Book Off
