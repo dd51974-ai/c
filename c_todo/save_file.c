@@ -6,6 +6,7 @@ int main(void)
     
     FILE *file; // ファイルを扱うためのポインタ
     file = fopen("tasks.txt", "w"); // ファイルを開く
+    
     if (file == NULL)
     {
         printf("File could not be opened\n");
@@ -14,9 +15,12 @@ int main(void)
 
     else
     {
-        printf("Write something\n");
-        fgets(buffer, sizeof(buffer), stdin);
-        fprintf(file, "%s", buffer);
+        while (fgets(buffer, sizeof(buffer), file))
+        {
+            fprintf(file, "%s", buffer);
+            printf("Write something\n");
+        }
+        
     }
     fclose(file); // ファイルを閉じる
     return 0;

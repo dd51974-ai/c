@@ -5,6 +5,8 @@ typedef struct todo // structure
 {
     /* data */
     char title[100]; // title name
+    FILE *file;
+    file = fopen("tasks.txt", "w");
     bool tasks_done; // if done something tasks
 } Task;
 
@@ -14,7 +16,6 @@ int main(void)
     int task_count = 0; // task_countは整数型の変数
     while (1)
     {
-        
         int choice ;
         printf("Select Number\n"); // 選択肢を与える表示を作った
         printf("1. Add Task\n");
