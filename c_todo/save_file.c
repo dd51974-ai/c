@@ -14,6 +14,7 @@ int main(void)
 
     else
     {
+        printf("Write something\n");
         fgets(buffer, sizeof(buffer), stdin);
         fprintf(file, "%s", buffer);
     }
