@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <string.h>
 
 int main(void)
 {
@@ -15,10 +16,11 @@ int main(void)
 
     else
     {
-        while (fgets(buffer, sizeof(buffer), file))
+        while (strcmp(buffer, "exit"))
         {
-            fprintf(file, "%s", buffer);
             printf("Write something\n");
+            fgets(buffer, sizeof(buffer),stdin);
+            fprintf(file, "%s", buffer);
         }
         
     }
