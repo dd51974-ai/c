@@ -16,11 +16,12 @@ int main(void)
 
     else
     {
-        while (strcspn(buffer, "exit"))
+        while (strcmp(buffer, "exit"))
         {
             printf("Write something\n");
             fgets(buffer, sizeof(buffer),stdin);
             fprintf(file, "%s", buffer);
+            buffer[strcspn(buffer, "\n")] = '\0';
         }
         
     }
