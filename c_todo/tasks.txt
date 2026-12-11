@@ -1,0 +1,5 @@
+GO to book off
+Go to TOYOTA
+Study Python
+Leaning C Language
+exit

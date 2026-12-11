@@ -16,7 +16,7 @@ int main(void)
 
     else
     {
-        while (strcmp(buffer, "exit"))
+        while (strcspn(buffer, "exit"))
         {
             printf("Write something\n");
             fgets(buffer, sizeof(buffer),stdin);
