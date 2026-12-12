@@ -23,7 +23,9 @@ int main(void)
         while (1)
         {
             printf("Write something\n");
-            fgets(buffer, sizeof(buffer),stdin);
+            ctime(&current_time);
+            fprintf(file, "%s", ctime(&current_time));
+            fgets(buffer,sizeof(buffer),stdin);
             buffer[strcspn(buffer, "\n")] = '\0';
             if (strcmp(buffer, "exit"))
             {
