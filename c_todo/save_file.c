@@ -16,13 +16,18 @@ int main(void)
 
     else
     {
-        while (strcmp(buffer, "exit"))
+        while (1)
         {
             printf("Write something\n");
             fgets(buffer, sizeof(buffer),stdin);
-            fprintf(file, "%s", buffer);
             buffer[strcspn(buffer, "\n")] = '\0';
+            if (strcmp(buffer, "exit"))
+            {
+                fprintf(file, "%s", buffer);
+                break;
+            }
         }
+        return 0;
         
     }
     fclose(file); // ファイルを閉じる
