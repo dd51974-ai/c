@@ -6,7 +6,7 @@ int main(void)
     char buffer[100];
     
     FILE *file; // ファイルを扱うためのポインタ
-    file = fopen("tasks.txt", "w"); // ファイルを開く
+    file = fopen("tasks.txt", "a"); // ファイルを開く
     
     if (file == NULL)
     {
