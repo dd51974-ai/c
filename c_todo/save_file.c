@@ -23,14 +23,15 @@ int main(void)
             buffer[strcspn(buffer, "\n")] = '\0';
             if (strcmp(buffer, "exit"))
             {
-                fprintf(file, "%s", buffer); // ループを終了
+                fprintf(file, "%s\n", buffer); // ループを終了
             }
             else
             {
-                fclose(file); // ファイルを閉じる
                 break;
             }
         }
+        fclose(file); // ファイルを閉じる
+
     }
     
     return 0;
