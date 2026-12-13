@@ -24,12 +24,12 @@ int main(void)
         {
             printf("Write something\n");
             ctime(&current_time);
-            fprintf(file, "%s", ctime(&current_time));
+            fprintf(file, "[%s]", ctime(&current_time));
             fgets(buffer,sizeof(buffer),stdin);
             buffer[strcspn(buffer, "\n")] = '\0';
             if (strcmp(buffer, "exit"))
             {
-                fprintf(file, "%s\n", buffer); // ループを終了
+                fprintf(file, "%s", buffer); // ループを終了
             }
             else
             {
