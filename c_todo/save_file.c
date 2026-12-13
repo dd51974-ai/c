@@ -5,7 +5,6 @@
 int main(void)
 {
     time_t current_time;
-    current_time = time(NULL);
     char buffer[100];
     
     FILE *file; // ファイルを扱うためのポインタ
@@ -23,12 +22,13 @@ int main(void)
         while (1)
         {
             printf("Write something\n");
-            ctime(&current_time);
-            fprintf(file, "[%s]", ctime(&current_time));
-            fgets(buffer,sizeof(buffer),stdin);
             buffer[strcspn(buffer, "\n")] = '\0';
             if (strcmp(buffer, "exit"))
             {
+                current_time = time(NULL);
+                ctime(&current_time);
+                fprintf(file, "[%s]", ctime(&current_time));
+                fgets(buffer,sizeof(buffer),stdin);
                 fprintf(file, "%s", buffer); // ループを終了
             }
             else

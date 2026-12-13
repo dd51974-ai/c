@@ -29,4 +29,19 @@ Sat Dec 12 21:34:20 2026
 ][Sun Dec 13 20:59:24 2026
 ]Go to MAZDA[Sun Dec 13 20:59:24 2026
 ]Buy RX-7 FD3S[Sun Dec 13 20:59:24 2026
-]
+][Sun Dec 13 21:04:51 2026
+
+]Go to BOOK OFF[Sun Dec 13 21:04:51 2026
+
+][Sun Dec 13 21:05:58 2026
+][Go to KOMERI][Sun Dec 13 21:05:58 2026
+][Sun Dec 13 21:13:34 2026
+]Learn C
+[Sun Dec 13 21:13:45 2026
+]Study Python
+[Sun Dec 13 21:13:49 2026
+]Study English
+[Sun Dec 13 21:13:57 2026
+]Go to Tokyo
+[Sun Dec 13 21:14:03 2026
+]exit
