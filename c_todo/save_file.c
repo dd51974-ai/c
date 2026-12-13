@@ -22,13 +22,13 @@ int main(void)
         while (1)
         {
             printf("Write something\n");
+            fgets(buffer,sizeof(buffer),stdin);
             buffer[strcspn(buffer, "\n")] = '\0';
             if (strcmp(buffer, "exit"))
             {
                 current_time = time(NULL);
                 ctime(&current_time);
                 fprintf(file, "[%s]", ctime(&current_time));
-                fgets(buffer,sizeof(buffer),stdin);
                 fprintf(file, "%s", buffer); // ループを終了
             }
             else

@@ -45,3 +45,17 @@ Sat Dec 12 21:34:20 2026
 ]Go to Tokyo
 [Sun Dec 13 21:14:03 2026
 ]exit
+[Sun Dec 13 21:21:31 2026
+]Go to CAINZ[Sun Dec 13 21:21:40 2026
+]Buy foods[Sun Dec 13 21:21:48 2026
+]Go to THE BIG[Sun Dec 13 21:21:52 2026
+]eixt[Sun Dec 13 21:23:08 2026
+]
+Go to KOMERI PRO[Sun Dec 13 21:23:23 2026
+]
+Go to CAINZ in FUEFUKI[Sun Dec 13 21:23:30 2026
+]
+Go to THE BIG[Sun Dec 13 21:26:53 2026
+]
+wxit[Sun Dec 13 21:30:30 2026
+]Go to TOYOTA
