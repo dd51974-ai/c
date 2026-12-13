@@ -58,4 +58,11 @@ Go to CAINZ in FUEFUKI[Sun Dec 13 21:23:30 2026
 Go to THE BIG[Sun Dec 13 21:26:53 2026
 ]
 wxit[Sun Dec 13 21:30:30 2026
-]Go to TOYOTA
+]Go to TOYOTA[Sun Dec 13 21:44:56 2026
+]Go to KOMERI[Sun Dec 13 21:45:10 2026
+]Go to FUJI SPEED WAY[Sun Dec 13 21:45:21 2026
+]Go to Tokyo[Sun Dec 13 21:45:32 2026
+]Get in the car[Thu Jan  1 09:00:08 1970] Go to FUJI SPEED WAY
+[Sun Dec 13 21:46:46 2026] Go to SUZUKA
+[Sun Dec 13 21:46:51 2026] Go to CAINZ
+[Sun Dec 13 21:46:57 2026] GO to KOMERI PRO

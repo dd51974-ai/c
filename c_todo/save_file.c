@@ -6,6 +6,7 @@ int main(void)
 {
     time_t current_time;
     char buffer[100];
+    char time_buffer[100]; // 新たに時間の変数を作った
     
     FILE *file; // ファイルを扱うためのポインタ
     file = fopen("tasks.txt", "a"); // ファイルを開く
@@ -22,14 +23,15 @@ int main(void)
         while (1)
         {
             printf("Write something\n");
+            strcpy(time_buffer, ctime(&current_time));
+            time_buffer[strcspn(time_buffer, "\n")] = '\0';
             fgets(buffer,sizeof(buffer),stdin);
             buffer[strcspn(buffer, "\n")] = '\0';
             if (strcmp(buffer, "exit"))
             {
                 current_time = time(NULL);
                 ctime(&current_time);
-                fprintf(file, "[%s]", ctime(&current_time));
-                fprintf(file, "%s", buffer); // ループを終了
+                fprintf(file, "[%s] %s\n", time_buffer, buffer);
             }
             else
             {
