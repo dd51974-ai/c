@@ -24,13 +24,12 @@ int main(void)
         {
             printf("Write something\n");
             fgets(buffer,sizeof(buffer),stdin);
-            time_buffer[strcspn(time_buffer, "\n")] = '\0';
             buffer[strcspn(buffer, "\n")] = '\0';
             if (strcmp(buffer, "exit"))
             {
                 current_time = time(NULL);
-                ctime(&current_time);
                 strcpy(time_buffer, ctime(&current_time));
+                time_buffer[strcspn(time_buffer, "\n")] = '\0'; // 改行の\nが反映しないようにするため
                 fprintf(file, "[%s] %s\n", time_buffer, buffer);
             }
             else
