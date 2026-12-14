@@ -23,14 +23,14 @@ int main(void)
         while (1)
         {
             printf("Write something\n");
-            strcpy(time_buffer, ctime(&current_time));
-            time_buffer[strcspn(time_buffer, "\n")] = '\0';
             fgets(buffer,sizeof(buffer),stdin);
+            time_buffer[strcspn(time_buffer, "\n")] = '\0';
             buffer[strcspn(buffer, "\n")] = '\0';
             if (strcmp(buffer, "exit"))
             {
                 current_time = time(NULL);
                 ctime(&current_time);
+                strcpy(time_buffer, ctime(&current_time));
                 fprintf(file, "[%s] %s\n", time_buffer, buffer);
             }
             else
